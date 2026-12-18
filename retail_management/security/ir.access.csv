@@ -1,0 +1,6 @@
+id,name,model_id,group_id/id,operation,domain
+acc_product,product,retail.product,base.group_user,crud,
+acc_customer,customer,retail.customer,base.group_user,crud,
+acc_tag,tag,retail.tag,base.group_user,crud,
+acc_order,order,retail.order,base.group_user,crud,
+acc_order_line,order_line,retail.order.line,base.group_user,crud,
